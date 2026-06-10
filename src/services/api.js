@@ -1,7 +1,7 @@
 
 // 💡 สมมติว่านี่คือ URL ของ API หลังบ้านที่เราจะเอาไปรันบน Vercel 
 // (ตอนพัฒนาในเครื่องคอมพิวเตอร์ เราจะใช้ localhost ไปก่อน)
-const API_BASE_URL = 'http://localhost:3000/api'; 
+const API_BASE_URL = 'https://world-cup-predictor-rosy.vercel.app/'; 
 
 export const apiService = {
   // ฟังก์ชันสำหรับดึงคะแนนรวม (Leaderboard)
